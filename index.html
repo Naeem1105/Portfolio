@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naeem Ahmed | Data &amp; Business Analyst Portfolio</title>
+  <meta name="description" content="Portfolio of Naeem Ahmed — Business Analyst specialising in Data &amp; Reporting, Power BI, SQL, Excel, DAX, and Python. 4+ years supporting US-based technology and digital clients.">
+  <meta name="author" content="Naeem Ahmed">
+  <meta name="theme-color" content="#0B1026">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="Naeem Ahmed | Data &amp; Business Analyst Portfolio">
+  <meta property="og:description" content="Business Analyst with 4+ years of experience in requirements gathering, reporting, Power BI, SQL, Excel, and DAX. Explore 12 completed dashboards and analytics projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="Images/Financial%20Analysis%20Dashboard.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Naeem Ahmed | Data &amp; Business Analyst Portfolio">
+  <meta name="twitter:description" content="Business Analyst | Data &amp; Reporting | Power BI, SQL, Excel, Python.">
+
+  <!-- Inline SVG Favicon (prevents 404 locally & on GitHub Pages) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%237C3AED'/%3E%3Cstop offset='50%25' stop-color='%2306B6D4'/%3E%3Cstop offset='100%25' stop-color='%23EC4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230B1026'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%23F4F7FF'%3ENA%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: Sora & Inter (graceful system fallbacks if CDN is unreachable) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Apply saved theme early to prevent flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('naeem-portfolio-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        /* localStorage may be blocked in restricted contexts */
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Optional CDN Libraries (pinned UMD builds; site remains fully readable if blocked) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Desktop Cursor Glow -->
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-universe" aria-hidden="true">
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-cyan"></div>
+    <div class="blob blob-pink"></div>
+    <div class="blob blob-amber"></div>
+    <div class="perspective-floor"></div>
+  </div>
+
+  <!-- Sticky Glass Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand" aria-label="Naeem Ahmed home">
+        <span class="brand-badge" aria-hidden="true">NA</span>
+        <span class="brand-name">Naeem Ahmed</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Toggle colour theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Featured Projects</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <!-- Interactive 3D WebGL Scene -->
+      <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- CSS 3D Fallback when WebGL or Three.js is unavailable -->
+      <div class="hero-css-fallback" id="hero-css-fallback" aria-hidden="true">
+        <div class="css-globe">
+          <div class="css-globe-ring ring-a"></div>
+          <div class="css-globe-ring ring-b"></div>
+          <div class="css-globe-ring ring-c"></div>
+        </div>
+        <div class="css-bars">
+          <span style="--h:42%; --c:#7C3AED;"></span>
+          <span style="--h:76%; --c:#06B6D4;"></span>
+          <span style="--h:58%; --c:#EC4899;"></span>
+          <span style="--h:92%; --c:#F59E0B;"></span>
+          <span style="--h:68%; --c:#06B6D4;"></span>
+        </div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Noida, India &middot; Data &amp; Business Analytics</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hi, I&rsquo;m</span>
+            <span class="gradient-name">Naeem Ahmed</span>
+          </h1>
+
+          <p class="hero-headline">
+            Business Analyst | Data &amp; Reporting | Power BI, SQL, Excel, Python
+          </p>
+
+          <p class="hero-typing-line" aria-live="polite">
+            <span class="typing-prefix">Focusing on</span>
+            <span class="typing-text" id="typing-text">Power BI Dashboards &amp; DAX</span>
+            <span class="typing-caret" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-pitch">
+            4+ years turning stakeholder requirements and pipeline data into clear, decision-ready reports and dashboards for US-based technology and digital clients.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary btn-magnetic">
+              <span>View projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-magnetic">
+              <span>Contact me</span>
+            </a>
+            <button type="button" class="btn btn-ghost copy-email-btn" data-copy-email="naeem110597@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy email</span>
+            </button>
+          </div>
+
+          <div class="hero-meta-strip">
+            <span class="hero-meta-label">Client engagements at</span>
+            <div class="hero-client-pills">
+              <span class="client-pill">Adobe</span>
+              <span class="client-pill">Airbnb</span>
+              <span class="client-pill">Netflix</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbit-stage">
+            <div class="orbit-ring orbit-ring-1" aria-hidden="true">
+              <span class="orbit-node node-violet"></span>
+            </div>
+            <div class="orbit-ring orbit-ring-2" aria-hidden="true">
+              <span class="orbit-node node-cyan"></span>
+            </div>
+            <div class="orbit-ring orbit-ring-3" aria-hidden="true">
+              <span class="orbit-node node-pink"></span>
+              <span class="orbit-node node-amber"></span>
+            </div>
+
+            <div class="portrait-frame">
+              <img
+                src="Images/Naeem.png"
+                alt="Portrait photo of Naeem Ahmed, Business Analyst and Data Analyst"
+                width="420"
+                height="420"
+                fetchpriority="high"
+                decoding="async"
+                class="portrait-img"
+              >
+            </div>
+
+            <div class="float-chip chip-pbi" aria-hidden="true">
+              <span class="chip-dot" style="background:#F59E0B;"></span>
+              Power BI
+            </div>
+            <div class="float-chip chip-sql" aria-hidden="true">
+              <span class="chip-dot" style="background:#06B6D4;"></span>
+              SQL
+            </div>
+            <div class="float-chip chip-excel" aria-hidden="true">
+              <span class="chip-dot" style="background:#10B981;"></span>
+              Excel
+            </div>
+            <div class="float-chip chip-python" aria-hidden="true">
+              <span class="chip-dot" style="background:#EC4899;"></span>
+              Python
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero KPI Snapshot (strictly factual values from profile & portfolio scope) -->
+      <div class="container hero-kpi-bar" aria-label="Portfolio highlights">
+        <div class="kpi-card glass-card">
+          <span class="kpi-value" data-count-target="4" data-count-suffix="+">4+</span>
+          <span class="kpi-label">Years experience</span>
+        </div>
+        <div class="kpi-card glass-card">
+          <span class="kpi-value" data-count-target="3">3</span>
+          <span class="kpi-label">US tech clients supported</span>
+        </div>
+        <div class="kpi-card glass-card">
+          <span class="kpi-value" data-count-target="12">12</span>
+          <span class="kpi-label">Completed projects</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Profile</span>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card gradient-border reveal">
+            <p class="about-lead">
+              Business Analyst with 4+ years of experience supporting US-based technology and digital clients. I work with hiring managers and cross-functional teams to gather requirements, define role specifications and turn pipeline data into clear reports and dashboards. Hands-on in Power BI, SQL, Excel and DAX.
+            </p>
+            <div class="about-highlights">
+              <div class="about-pill">
+                <span class="pill-accent violet"></span>
+                <span><strong>Requirements &amp; Stakeholders:</strong> Aligning hiring managers, internal teams and external vendors.</span>
+              </div>
+              <div class="about-pill">
+                <span class="pill-accent cyan"></span>
+                <span><strong>Reporting &amp; BI:</strong> Interactive Power BI dashboards, DAX measures and recurring conversion reports.</span>
+              </div>
+              <div class="about-pill">
+                <span class="pill-accent pink"></span>
+                <span><strong>Data Workflows:</strong> SQL analysis, Excel PivotTables and Power Query data preparation.</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="about-facts glass-card reveal" aria-label="Quick facts">
+            <h3 class="facts-heading">At a Glance</h3>
+            <dl class="facts-list">
+              <div class="fact-row">
+                <dt>Location</dt>
+                <dd>Noida, India</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Current Role</dt>
+                <dd>Business Analyst, Reporting &amp; Analytics</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Company</dt>
+                <dd>Akraya</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Client Focus</dt>
+                <dd>Adobe, Airbnb &amp; Netflix</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Core Stack</dt>
+                <dd>Power BI, DAX, SQL, Excel, Python</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Education</dt>
+                <dd>B.Tech, Computer Science &amp; Engineering (2020)</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE TIMELINE -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Career Journey</span>
+          <h2 id="experience-heading" class="section-title">Experience</h2>
+          <p class="section-subtitle">Supporting enterprise recruiting pipelines and reporting across US technology and digital accounts.</p>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node node-current" aria-hidden="true"></div>
+            <div class="timeline-card glass-card gradient-border">
+              <div class="timeline-top">
+                <div>
+                  <span class="timeline-badge badge-current">Current Role</span>
+                  <h3 class="timeline-role">Business Analyst, Reporting &amp; Analytics</h3>
+                  <p class="timeline-company">Akraya &middot; Noida</p>
+                </div>
+                <time class="timeline-date">March 2026 &ndash; Present</time>
+              </div>
+              <ul class="timeline-list">
+                <li>Partner with hiring managers and stakeholders at Adobe, Airbnb and Netflix to gather requirements and define role specifications for Business, Marketing and IT positions.</li>
+                <li>Build and maintain Power BI dashboards tracking hire/submission, interview/submission and offer/interview ratios.</li>
+                <li>Develop recurring reports on productivity and conversion across the recruiting pipeline.</li>
+                <li>Work with internal teams and external vendors to keep processes consistent.</li>
+                <li>Document requirements and process standards across concurrent client engagements.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="mini-tag">Adobe</span>
+                <span class="mini-tag">Airbnb</span>
+                <span class="mini-tag">Netflix</span>
+                <span class="mini-tag">Power BI</span>
+                <span class="mini-tag">Pipeline Analytics</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div class="timeline-card glass-card gradient-border">
+              <div class="timeline-top">
+                <div>
+                  <h3 class="timeline-role">Account Executive, Requirements &amp; Pipeline Analytics</h3>
+                  <p class="timeline-company">Mindlance &middot; Noida</p>
+                </div>
+                <time class="timeline-date">January 2022 &ndash; February 2026</time>
+              </div>
+              <ul class="timeline-list">
+                <li>Translated client requirements into role and skill specifications across Marketing, IT and non-IT functions for US clients.</li>
+                <li>Analysed requisition and pipeline data in the ATS and Excel to surface trends for managers and leadership.</li>
+                <li>Led stakeholder calls to clarify needs and align teams and clients.</li>
+                <li>Tracked hiring trends and pipeline metrics for planning and process improvement.</li>
+                <li>Documented and standardised processes.</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="mini-tag">Excel</span>
+                <span class="mini-tag">ATS Analytics</span>
+                <span class="mini-tag">Stakeholder Alignment</span>
+                <span class="mini-tag">Process Standards</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SKILLS SECTION (Grouped 3D chips, NO percentage bars) -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Tools</h2>
+          <p class="section-subtitle">Grouped by domain — focused on hands-on business analysis, reporting and data tooling.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group glass-card reveal" style="--accent: #7C3AED;">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </span>
+              <h3>Business Analysis</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="skill-chip">Requirements gathering</span>
+              <span class="skill-chip">Needs analysis</span>
+              <span class="skill-chip">Stakeholder management</span>
+              <span class="skill-chip">Process documentation</span>
+              <span class="skill-chip">Decision support</span>
+              <span class="skill-chip">Cross-functional collaboration</span>
+            </div>
+          </article>
+
+          <article class="skill-group glass-card reveal" style="--accent: #F59E0B;">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              </span>
+              <h3>Power BI &amp; Analytics</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="skill-chip">Interactive dashboards</span>
+              <span class="skill-chip">Data modelling</span>
+              <span class="skill-chip">DAX</span>
+              <span class="skill-chip">Power Query</span>
+              <span class="skill-chip">Advanced Excel</span>
+            </div>
+          </article>
+
+          <article class="skill-group glass-card reveal" style="--accent: #06B6D4;">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </span>
+              <h3>SQL</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="skill-chip">Joins</span>
+              <span class="skill-chip">Window functions</span>
+              <span class="skill-chip">CASE</span>
+              <span class="skill-chip">Subqueries</span>
+              <span class="skill-chip">Aggregates</span>
+            </div>
+          </article>
+
+          <article class="skill-group glass-card reveal" style="--accent: #EC4899;">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <h3>Python</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="skill-chip">Pandas</span>
+              <span class="skill-chip">NumPy</span>
+              <span class="skill-chip">Matplotlib</span>
+            </div>
+          </article>
+
+          <article class="skill-group glass-card skill-group-wide reveal" style="--accent: #8B5CF6;">
+            <div class="skill-group-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </span>
+              <h3>Tools &amp; Platforms</h3>
+            </div>
+            <div class="chip-cloud">
+              <span class="skill-chip">JobDiva</span>
+              <span class="skill-chip">Microsoft Suite</span>
+              <span class="skill-chip">MS Teams</span>
+              <span class="skill-chip">Zoom</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS (COMPLETED) -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Portfolio Work</span>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Completed dashboards and analytics builds. Expand any card for details, or click a screenshot to zoom.</p>
+        </div>
+
+        <!-- Unified Project Filter & Search Controls -->
+        <div class="projects-toolbar glass-card reveal" role="region" aria-label="Filter and search projects">
+          <div class="filter-group" role="group" aria-label="Filter projects by tool">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="power-bi" aria-pressed="false">Power BI</button>
+            <button type="button" class="filter-btn" data-filter="excel" aria-pressed="false">Excel</button>
+            <button type="button" class="filter-btn" data-filter="sql" aria-pressed="false">SQL</button>
+            <button type="button" class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="search-box" for="project-search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span class="sr-only">Search projects</span>
+              <input type="search" id="project-search" placeholder="Search projects or tools&hellip;" autocomplete="off">
+            </label>
+
+            <div class="expand-controls">
+              <button type="button" class="btn-utility" id="expand-all-btn">Expand all</button>
+              <button type="button" class="btn-utility" id="collapse-all-btn">Collapse all</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="filter-status" id="filter-status" aria-live="polite">Showing 12 completed projects.</p>
+
+        <!-- Empty search/filter state -->
+        <div class="empty-state glass-card" id="empty-state" hidden>
+          <p class="empty-title">No matching projects found</p>
+          <p class="empty-text">Try clearing the search box or switching to a different filter.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Reset filters</button>
+        </div>
+
+        <div class="projects-grid" id="completed-projects-grid">
+          <!-- 1. Hospital Performance Analysis -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="power-bi" data-search="hospital performance analysis power bi admissions utilisation power query dax slicers monthly trend admission type doughnut drillthrough tooltips length of stay">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/Hospital%20Dashboard.png" data-lightbox-title="Hospital Performance Analysis" data-lightbox-tool="Power BI" data-lightbox-caption="Power BI report featuring Year and Month slicers, monthly admissions trend, admission-type doughnut, drillthrough and tooltips." aria-label="View full screenshot of Hospital Performance Analysis dashboard">
+                <img
+                  src="Images/Hospital%20Dashboard.png"
+                  alt="Power BI Hospital Performance Dashboard showing KPI cards, Year and Month slicers, monthly trend chart, bar chart, treemap, and admission-type doughnut chart"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Hospital Performance Analysis</h3>
+              <p class="project-summary">Interactive Power BI dashboard helping administrators monitor admissions, utilisation and length of stay.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Problem</h4>
+                    <p>How can administrators monitor admissions and utilisation to plan resources?</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Power Query cleaning, data model, DAX measures, Year/Month slicers, monthly trend, admission-type doughnut, drillthrough and tooltips.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Highlights</h4>
+                    <p>Length-of-stay and admission-type analysis.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 2. IPL Cricket Analytics -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="power-bi" data-search="ipl cricket analytics power bi team player venue performance seasons dax match explorer 1169 matches 374k runs 14k sixes 175">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/IPL%20Analytics.jpg" data-lightbox-title="IPL Cricket Analytics" data-lightbox-tool="Power BI" data-lightbox-caption="Multi-page IPL Power BI overview featuring season metrics, stadium usage, umpire counts, and qualifying teams." aria-label="View full screenshot of IPL Cricket Analytics dashboard">
+                <img
+                  src="Images/IPL%20Analytics.jpg"
+                  alt="Power BI IPL Overview dashboard displaying team, season, stadium usage, runs per inning, umpire frequency, and qualifying teams visuals"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">IPL Cricket Analytics</h3>
+              <p class="project-summary">Multi-page Power BI report exploring team, player, match and venue performance across seasons.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Problem</h4>
+                    <p>What drives team, player and venue performance across seasons?</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Data model, DAX, season filters; Home, Team, Player, Match Explorer and Venue Insights pages.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Highlights</h4>
+                    <div class="mini-kpi-grid">
+                      <div class="mini-kpi">
+                        <span class="mini-kpi-val" data-count-target="1169" data-count-format="comma">1,169</span>
+                        <span class="mini-kpi-lbl">Matches</span>
+                      </div>
+                      <div class="mini-kpi">
+                        <span class="mini-kpi-val" data-count-prefix="~" data-count-target="374" data-count-suffix="K">~374K</span>
+                        <span class="mini-kpi-lbl">Runs</span>
+                      </div>
+                      <div class="mini-kpi">
+                        <span class="mini-kpi-val" data-count-prefix="~" data-count-target="14" data-count-suffix="K">~14K</span>
+                        <span class="mini-kpi-lbl">Sixes</span>
+                      </div>
+                      <div class="mini-kpi">
+                        <span class="mini-kpi-val" data-count-target="175">175</span>
+                        <span class="mini-kpi-lbl">Highest score</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 3. IPL Data Analysis (SQL) -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="sql" data-search="ipl data analysis sql joins aggregates window functions case team player performance match outcomes top performers">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media project-media-code media-sql" aria-hidden="true">
+              <div class="code-chrome">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">ipl_analysis.sql</span>
+              </div>
+              <pre class="code-snippet"><code><span class="kw">SELECT</span> team, player,
+       <span class="fn">SUM</span>(runs) <span class="kw">AS</span> total_runs,
+       <span class="fn">RANK</span>() <span class="kw">OVER</span> (<span class="kw">ORDER BY</span> <span class="fn">SUM</span>(runs) <span class="kw">DESC</span>)
+<span class="kw">FROM</span> matches <span class="kw">JOIN</span> deliveries <span class="kw">USING</span> (match_id)
+<span class="kw">GROUP BY</span> team, player;</code></pre>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-sql">SQL</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">IPL Data Analysis</h3>
+              <p class="project-summary">Structured SQL exploration of team and player performance, match outcomes and top performers.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Joins, aggregates, window functions and CASE to analyse team and player performance, match outcomes and top performers.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 4. Financial Performance Dashboard -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="power-bi" data-search="financial performance dashboard power bi revenue expenses profitability power query dax kpi cards trend visuals interactive filters">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/Financial%20Analysis%20Dashboard.png" data-lightbox-title="Financial Performance Dashboard" data-lightbox-tool="Power BI" data-lightbox-caption="Power BI financial reporting dashboard with KPI cards, regional breakdowns, trend visuals and interactive slicers." aria-label="View full screenshot of Financial Performance Dashboard">
+                <img
+                  src="Images/Financial%20Analysis%20Dashboard.png"
+                  alt="Power BI Financial Performance Dashboard featuring Year, Quarter and Rank slicers, KPI cards, doughnut chart, combo chart, monthly trend, and store treemap"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Financial Performance Dashboard</h3>
+              <p class="project-summary">Interactive Power BI view designed to monitor revenue, expenses and profitability trends.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Problem</h4>
+                    <p>How can managers monitor revenue, expenses and profitability?</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Power Query cleaning, DAX calculations, KPI cards, trend visuals, interactive filters.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 5. Indian Crime Analysis 2024 -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="excel" data-search="indian crime analysis 2024 excel states union territories pivottables pivotcharts lookups conditional formatting slicers validation">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/Excel%20Project1.jpg" data-lightbox-title="Indian Crime Analysis 2024" data-lightbox-tool="Excel" data-lightbox-caption="Interactive spreadsheet dashboard built with PivotTables, PivotCharts, slicers and conditional formatting." aria-label="View full screenshot of Indian Crime Analysis 2024 Excel dashboard">
+                <img
+                  src="Images/Excel%20Project1.jpg"
+                  alt="Crime Analysis Dashboard screenshot with summary cards, category slicers, bar charts, and doughnut breakdown"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-excel">Excel</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Indian Crime Analysis 2024</h3>
+              <p class="project-summary">Excel workbook exploring reported crime patterns across states and union territories.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Problem</h4>
+                    <p>How do reported crime patterns differ across states and union territories?</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Data cleaning, PivotTables, PivotCharts, lookups, conditional formatting, slicers, validation.</p>
+                  </div>
+                  <div class="detail-note">
+                    <strong>Note:</strong> Counts reflect reported cases and are not adjusted for population.
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 6. Employee Management System (Python) -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="python" data-search="employee management system python menu driven crud add view search update delete input validation duplicate id payroll summary 8 sample records">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media project-media-code media-python" aria-hidden="true">
+              <div class="code-chrome">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">employee_system.py</span>
+              </div>
+              <pre class="code-snippet"><code><span class="kw">def</span> <span class="fn">menu</span>():
+    <span class="str">"""1. Add  2. View  3. Search
+    4. Update  5. Delete  6. Payroll"""</span>
+    <span class="kw">if</span> emp_id <span class="kw">in</span> employees:
+        <span class="kw">return</span> <span class="str">"Duplicate ID rejected"</span></code></pre>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-python">Python</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Employee Management System</h3>
+              <p class="project-summary">Menu-driven Python application for employee CRUD operations, validation and payroll summaries.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Menu-driven app with add, view, search, update and delete; input validation; duplicate ID checks; monthly and annual pay; payroll summary on 8 sample records.</p>
+                  </div>
+                  <div class="detail-block">
+                    <h4>Highlights</h4>
+                    <p>Next step: persistent storage.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 7. Sales Performance Dashboard -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="power-bi" data-search="sales performance dashboard power bi interactive reporting">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/Sales%20Performance%20Dashboard.jpg" data-lightbox-title="Sales Performance Dashboard" data-lightbox-tool="Power BI" data-lightbox-caption="Interactive sales performance reporting." aria-label="View full screenshot of Sales Performance Dashboard">
+                <img
+                  src="Images/Sales%20Performance%20Dashboard.jpg"
+                  alt="Power BI Sales Performance Dashboard displaying interactive sales performance reporting visuals"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Sales Performance Dashboard</h3>
+              <p class="project-summary">Interactive sales performance reporting.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Summary</h4>
+                    <p>Interactive sales performance reporting.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 8. Retail Sales & Customer Analysis -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="excel sql" data-search="retail sales customer analysis excel sql revenue products regions repeat customers">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media project-media-code media-sql" aria-hidden="true">
+              <div class="code-chrome">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">retail_customers.sql</span>
+              </div>
+              <pre class="code-snippet"><code><span class="kw">SELECT</span> region, product,
+       <span class="fn">SUM</span>(revenue) <span class="kw">AS</span> total_revenue,
+       <span class="fn">COUNT</span>(<span class="kw">DISTINCT</span> customer_id) <span class="kw">AS</span> customers
+<span class="kw">FROM</span> retail_sales
+<span class="kw">GROUP BY</span> region, product;</code></pre>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-excel">Excel</span>
+                <span class="tool-badge tool-sql">SQL</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Retail Sales &amp; Customer Analysis</h3>
+              <p class="project-summary">Analysis covering revenue, products, regions and repeat customers.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>What I did</h4>
+                    <p>Revenue, products, regions and repeat customer analysis using Excel and SQL.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 9. HR Analytics & Employee Attrition -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="power-bi excel" data-search="hr analytics employee attrition power bi excel workforce reporting">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/HR%20Analytics%20Dashboard.jpg" data-lightbox-title="HR Analytics &amp; Employee Attrition" data-lightbox-tool="Power BI, Excel" data-lightbox-caption="Power BI and Excel workforce reporting and employee attrition dashboard." aria-label="View full screenshot of HR Analytics and Employee Attrition dashboard">
+                <img
+                  src="Images/HR%20Analytics%20Dashboard.jpg"
+                  alt="HR Analytics Dashboard showing workforce and employee attrition visuals built with Power BI and Excel"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="tool-badge tool-excel">Excel</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">HR Analytics &amp; Employee Attrition</h3>
+              <p class="project-summary">Power BI and Excel dashboard focused on workforce reporting and employee attrition.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Focus</h4>
+                    <p>Workforce reporting and employee attrition analysis using Power BI and Excel.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 10. E-commerce Data Analysis -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="sql python" data-search="e-commerce ecommerce data analysis sql python olist dataset">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media">
+              <button type="button" class="media-zoom-btn" data-lightbox-src="Images/E_Commerce%20Dashboard.jpg" data-lightbox-title="E-commerce Data Analysis" data-lightbox-tool="SQL, Python" data-lightbox-caption="E-commerce data analysis on the Olist dataset using SQL and Python." aria-label="View full screenshot of E-commerce Data Analysis dashboard">
+                <img
+                  src="Images/E_Commerce%20Dashboard.jpg"
+                  alt="E-commerce dashboard displaying order trends, geographic distribution, product categories, delivery analysis, payment types, and top sellers on the Olist dataset"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Zoom
+                </span>
+              </button>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-sql">SQL</span>
+                <span class="tool-badge tool-python">Python</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">E-commerce Data Analysis</h3>
+              <p class="project-summary">SQL and Python data analysis on the Olist e-commerce dataset.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Dataset &amp; Tools</h4>
+                    <p>E-commerce data analysis on the Olist dataset using SQL and Python.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 11. Health Insurance Claims Analysis -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="sql power-bi" data-search="health insurance claims analysis sql power bi">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media project-media-code media-sql" aria-hidden="true">
+              <div class="code-chrome">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">insurance_claims.sql</span>
+              </div>
+              <pre class="code-snippet"><code><span class="kw">SELECT</span> claim_type, status,
+       <span class="fn">COUNT</span>(*) <span class="kw">AS</span> claim_count,
+       <span class="fn">SUM</span>(claim_amount) <span class="kw">AS</span> total_amount
+<span class="kw">FROM</span> insurance_claims
+<span class="kw">GROUP BY</span> claim_type, status;</code></pre>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-sql">SQL</span>
+                <span class="tool-badge tool-pbi">Power BI</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Health Insurance Claims Analysis</h3>
+              <p class="project-summary">SQL and Power BI analysis examining health insurance claims data.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Tools &amp; Focus</h4>
+                    <p>Health insurance claims analysis using SQL and Power BI.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- 12. Business Sales Forecasting -->
+          <article class="project-card glass-card gradient-border tilt-card" data-status="completed" data-tools="python" data-search="business sales forecasting python">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="project-media project-media-code media-python" aria-hidden="true">
+              <div class="code-chrome">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="code-file">sales_forecasting.py</span>
+              </div>
+              <pre class="code-snippet"><code><span class="kw">import</span> pandas <span class="kw">as</span> pd
+<span class="kw">import</span> matplotlib.pyplot <span class="kw">as</span> plt
+
+df = pd.<span class="fn">read_csv</span>(<span class="str">"sales_history.csv"</span>)
+<span class="fn">forecast_pipeline</span>(df)</code></pre>
+            </div>
+            <div class="project-body">
+              <div class="project-badges">
+                <span class="tool-badge tool-python">Python</span>
+                <span class="status-badge status-done">Completed</span>
+              </div>
+              <h3 class="project-title">Business Sales Forecasting</h3>
+              <p class="project-summary">Python workflow focused on business sales forecasting.</p>
+              <details class="project-details">
+                <summary class="details-summary">
+                  <span class="summary-label-open">Expand details</span>
+                  <span class="summary-label-close">Hide details</span>
+                  <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </summary>
+                <div class="details-content">
+                  <div class="detail-block">
+                    <h4>Tools &amp; Focus</h4>
+                    <p>Business sales forecasting using Python.</p>
+                  </div>
+                </div>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Academic Background</span>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card glass-card gradient-border reveal">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="edu-content">
+              <span class="edu-year">2020</span>
+              <h3 class="edu-degree">B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="edu-school">Mohammad Ali Jauhar University, Rampur, Uttar Pradesh</p>
+            </div>
+          </article>
+
+          <article class="education-card glass-card gradient-border reveal">
+            <div class="edu-icon edu-icon-school" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <div class="edu-content">
+              <span class="edu-year">Schooling</span>
+              <h3 class="edu-degree">Class 12th &amp; Class 10th</h3>
+              <p class="edu-school">Vidyagyan School</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION (No backend, no fake form, no GitHub button) -->
+    <section id="contact" class="section section-contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel glass-card gradient-border reveal">
+          <span class="section-kicker">Let&rsquo;s Connect</span>
+          <h2 id="contact-heading" class="section-title">Ready to talk Data &amp; Analytics?</h2>
+          <p class="contact-subtitle">
+            Open to conversations about Data Analyst and Business Analyst roles. Reach out directly via email, phone or LinkedIn.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:naeem110597@gmail.com" class="contact-btn contact-btn-email btn-magnetic">
+              <span class="contact-btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <span class="contact-btn-text">
+                <span class="contact-btn-label">Email</span>
+                <span class="contact-btn-value">naeem110597@gmail.com</span>
+              </span>
+            </a>
+
+            <a href="tel:+919719872800" class="contact-btn contact-btn-phone btn-magnetic">
+              <span class="contact-btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span class="contact-btn-text">
+                <span class="contact-btn-label">Phone</span>
+                <span class="contact-btn-value">+91 97198 72800</span>
+              </span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/naeem-ahmed-163538a2" target="_blank" rel="noopener noreferrer" class="contact-btn contact-btn-linkedin btn-magnetic">
+              <span class="contact-btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                </svg>
+              </span>
+              <span class="contact-btn-text">
+                <span class="contact-btn-label">LinkedIn</span>
+                <span class="contact-btn-value">naeem-ahmed-163538a2</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="contact-copy-row">
+            <button type="button" class="btn btn-secondary copy-email-btn" data-copy-email="naeem110597@gmail.com">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span>Copy email address</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Naeem Ahmed &middot; Noida, India</p>
+      <p class="footer-note">Built with HTML5, CSS3 &amp; vanilla JavaScript &middot; Static &amp; serverless</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast notification for Copy Email -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-meta">
+          <span class="lightbox-tool" id="lightbox-tool"></span>
+          <h3 class="lightbox-title" id="lightbox-title">Screenshot Preview</h3>
+        </div>
+        <div class="lightbox-tools">
+          <button type="button" class="lb-btn" id="lb-zoom-out" aria-label="Zoom out" title="Zoom out (-)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <span class="lb-zoom-readout" id="lb-zoom-readout">100%</span>
+          <button type="button" class="lb-btn" id="lb-zoom-in" aria-label="Zoom in" title="Zoom in (+)">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+          </button>
+          <button type="button" class="lb-btn" id="lb-zoom-reset" aria-label="Reset zoom" title="Reset zoom (0)">1:1</button>
+          <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close screenshot viewer" title="Close (Esc)">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous screenshot" title="Previous (Left Arrow)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+
+        <div class="lightbox-viewport" id="lightbox-viewport">
+          <img id="lightbox-img" src="" alt="" class="lightbox-img">
+        </div>
+
+        <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next screenshot" title="Next (Right Arrow)">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-footer">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 7</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
